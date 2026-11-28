@@ -1,0 +1,13 @@
+node_modules/
+dist/
+assets/
+src/foundation/media/
+docs/*.png
+esh-catalog*.json
+research/*.json
+research/*.html
+research/prompts/
+package-lock.json
+docs/esh-data-architecture-v0.2.md
+docs/esh-solutions-*.md
+docs/esh-demonstration-contract.md

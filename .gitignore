@@ -1,0 +1,10 @@
+dist/
+node_modules/
+.env*
+*.log
+*.tmp
+*.bak
+/esh-catalog*.json
+/research/
+/assets/Nova pasta/
+/docs/esh-data-architecture-v0.2.md

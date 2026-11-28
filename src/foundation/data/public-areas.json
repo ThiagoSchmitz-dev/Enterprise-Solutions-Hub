@@ -1,0 +1,67 @@
+[
+  {
+    "id": "area-ai",
+    "order": 1,
+    "name": "IA e Sistemas Inteligentes"
+  },
+  {
+    "id": "area-cyber",
+    "order": 2,
+    "name": "Cibersegurança e Confiança Digital"
+  },
+  {
+    "id": "area-data",
+    "order": 3,
+    "name": "Engenharia de Dados e Análise de Dados"
+  },
+  {
+    "id": "area-cloud",
+    "order": 4,
+    "name": "Nuvem e Infraestrutura"
+  },
+  {
+    "id": "area-software",
+    "order": 5,
+    "name": "Desenvolvimento e Modernização de Software"
+  },
+  {
+    "id": "area-integration",
+    "order": 6,
+    "name": "Integração e Automação Empresarial"
+  },
+  {
+    "id": "area-industrial",
+    "order": 7,
+    "name": "Tecnologia Industrial e Robótica"
+  },
+  {
+    "id": "area-iot",
+    "order": 8,
+    "name": "Internet das Coisas e Sistemas Embarcados"
+  },
+  {
+    "id": "area-quality",
+    "order": 9,
+    "name": "Engenharia de Qualidade e Testes"
+  },
+  {
+    "id": "area-network",
+    "order": 10,
+    "name": "Engenharia de Redes e Conectividade"
+  },
+  {
+    "id": "area-business-systems",
+    "order": 11,
+    "name": "Sistemas de Gestão Empresarial"
+  },
+  {
+    "id": "area-web-mobile",
+    "order": 12,
+    "name": "Soluções Web e Mobile"
+  },
+  {
+    "id": "area-governance",
+    "order": 13,
+    "name": "Governança e Conformidade de TI"
+  }
+]

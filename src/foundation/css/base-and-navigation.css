@@ -1,0 +1,234 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --speed: 180ms;
+  --ease: cubic-bezier(0.2, 0.65, 0.3, 1);
+  --transition: var(--speed) var(--ease);
+  --hot: #ff6571;
+  --active-surface: #281015;
+  --focus: #fff;
+  --accent: #ff1726;
+  --line: #51494e;
+  --muted: #c7c4c7;
+  --inset: clamp(18px, 3.35vw, 66px);
+  font:
+    16px/1.35 Arial,
+    Helvetica,
+    sans-serif;
+  background: #060304;
+  color: #f9f8f9;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+.skip {
+  position: absolute;
+  top: -5rem;
+  left: 1rem;
+  padding: 0.6rem;
+  z-index: 4;
+  background: black;
+}
+.skip:focus {
+  top: 0;
+}
+header,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 2.25vw;
+  padding: 8px 4%;
+  background: #010101;
+}
+header {
+  min-height: 89px;
+  border-bottom: 1px solid #b80d13;
+}
+.brand,
+.signature {
+  width: clamp(200px, 19.45vw, 325px);
+  display: flex;
+  align-items: center;
+  gap: 0.65em;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-size: clamp(0.68rem, 0.95vw, 1rem);
+  line-height: 1.25;
+}
+.brand img,
+.signature img {
+  width: 22%;
+  height: auto;
+  flex: none;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.9vw;
+  border-left: 1px solid #888;
+  padding-left: 2.4vw;
+}
+nav a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 13px 6px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+nav a[aria-current] {
+  color: var(--hot);
+  border-color: var(--accent);
+}
+.home:not(:has(#sobre:target)) .on-story,
+.home:has(#sobre:target) .on-landing {
+  display: none;
+}
+nav a,
+.section-title a,
+.contacts a {
+  transition:
+    color var(--transition),
+    background-color var(--transition),
+    border-color var(--transition);
+}
+nav a:active,
+.contacts a:active {
+  background: var(--active-surface);
+}
+.chevron {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+  flex: none;
+}
+.search,
+.query {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 10px 16px;
+  color: #eee;
+}
+.search {
+  margin-left: auto;
+  width: clamp(200px, 18vw, 300px);
+}
+.search {
+  min-height: 44px;
+  transition:
+    border-color var(--transition),
+    color var(--transition);
+}
+[hidden] {
+  display: none !important;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.glass {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border: 1.6px solid currentColor;
+  border-radius: 50%;
+  position: relative;
+  flex: none;
+}
+.glass::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 1.6px;
+  background: currentColor;
+  right: -6px;
+  bottom: -3px;
+  transform: rotate(45deg);
+}
+input,
+button,
+select {
+  font: inherit;
+  color: inherit;
+}
+input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+}
+input::placeholder {
+  color: #c5c3c5;
+  opacity: 1;
+}
+button:disabled,
+input:disabled {
+  cursor: default;
+  opacity: 1;
+}
+main {
+  flex: 1;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2 {
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+em,
+b {
+  color: var(--accent);
+  font-style: normal;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.29em;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+.eyebrow::before,
+.section-title h2::before,
+aside h2::before {
+  content: '';
+  display: inline-block;
+  background: var(--accent);
+  width: 9px;
+  height: 23px;
+  transform: skew(-19deg);
+  flex: none;
+}
